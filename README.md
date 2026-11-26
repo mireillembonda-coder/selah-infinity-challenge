@@ -8,6 +8,7 @@ Tracker de défi personnel : objectifs quotidiens et hebdomadaires notés (fait 
 
 - Une seule page, `index.html` (React chargé depuis cdnjs, aucune compilation).
 - Les données de chaque personne restent dans **son** navigateur (`localStorage`), rien n'est envoyé à un serveur.
+- **Installable sur téléphone (PWA)** : dans Chrome, menu ⋮ → « Installer l'application ». Elle s'ouvre ensuite en plein écran et fonctionne sans connexion (`manifest.webmanifest`, `sw.js`, `icons/`).
 - Lien pré-rempli possible : `?preset=<configuration JSON encodée en base64>`.
 
 ## Mise en ligne
